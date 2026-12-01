@@ -1,0 +1,5 @@
+import { ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+const picks=[{brand:'NIKE',note:'The everyday icon',rank:'01'},{brand:'ZARA',note:'Modern proportions',rank:'02'},{brand:'LEVI’S',note:'Made to outlast',rank:'03'},{brand:'adidas',note:'Sport, reimagined',rank:'04'}];
+export default function TrendingBrands(){return <section className="home-section trend-brands-section"><div className="trend-brands-heading"><p className="eyebrow-muted">ON OUR RADAR</p><h2 className="editorial-section-title">Labels to <em>know.</em></h2><p className="section-note mt-3">The names setting the pace<br/>right now.</p></div><div className="trend-brands-list">{picks.map((item)=><Link to="/brands" key={item.brand} className="trend-brand-row"><span className="trend-brand-rank">{item.rank}</span><span className="trend-brand-name">{item.brand}</span><span className="trend-brand-note">{item.note}</span><ArrowUpRight size={15} className="trend-brand-arrow"/></Link>)}</div></section>}

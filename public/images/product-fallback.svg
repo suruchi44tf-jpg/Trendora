@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Product image unavailable">
+  <rect width="600" height="750" fill="#ebe7e1"/>
+  <g fill="none" stroke="#9a70c7" stroke-width="5" opacity=".7">
+    <path d="M300 250a42 42 0 1 1 42-42M300 250v36l-145 98c-16 11-8 36 11 36h268c19 0 27-25 11-36l-145-98" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="300" y="500" fill="#77716c" font-family="sans-serif" font-size="20" text-anchor="middle" letter-spacing="4">TRENDORA</text>
+</svg>

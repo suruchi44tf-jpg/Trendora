@@ -1,0 +1,28 @@
+export const brandCategories = ['Luxury','Sportswear','Streetwear','Casualwear','Premium','Contemporary'];
+
+export const brands = [
+  {name:'Nike',className:'font-black italic tracking-[-.12em]',category:'Sportswear',description:'Performance, culture, and the everyday uniform.'},
+  {name:'Adidas',className:'font-black tracking-[-.07em]',category:'Sportswear',description:'Sport heritage with a modern point of view.'},
+  {name:'Puma',className:'font-black italic tracking-[-.06em]',category:'Sportswear',description:'Sport-inspired essentials with an edge.'},
+  {name:'Zara',className:'font-serif font-medium tracking-[.13em]',category:'Contemporary',description:'A constantly evolving take on modern dressing.'},
+  {name:'H&M',className:'font-black tracking-[-.08em]',category:'Casualwear',description:'New-season ideas for everyday wardrobes.'},
+  {name:'Levi’s',className:'font-bold tracking-[-.05em]',category:'Casualwear',description:'The original denim, made to be lived in.'},
+  {name:'Calvin Klein',className:'font-medium tracking-[-.05em]',category:'Premium',description:'Clean lines and iconic American minimalism.'},
+  {name:'Tommy Hilfiger',className:'font-bold tracking-[-.04em]',category:'Premium',description:'Classic American style with a fresh spirit.'},
+  {name:'Ralph Lauren',className:'font-serif font-medium',category:'Luxury',description:'A world of considered, enduring classics.'},
+  {name:'Gucci',className:'font-serif font-medium tracking-[.08em]',category:'Luxury',description:'Italian craftsmanship and expressive design.'},
+  {name:'Prada',className:'font-serif font-medium tracking-[.12em]',category:'Luxury',description:'Intellectual design with a distinct attitude.'},
+  {name:'Louis Vuitton',className:'font-serif font-medium tracking-[.08em]',category:'Luxury',description:'Travel, craft, and a lasting design language.'},
+  {name:'Armani',className:'font-medium tracking-[.16em]',category:'Luxury',description:'Refined Italian tailoring and modern ease.'},
+  {name:'Uniqlo',className:'font-black tracking-[-.04em]',category:'Casualwear',description:'Thoughtful essentials built around everyday life.'},
+  {name:'New Balance',className:'font-bold tracking-[-.06em]',category:'Sportswear',description:'Independent spirit and all-day comfort.'},
+  {name:'Reebok',className:'font-black tracking-[-.04em]',category:'Sportswear',description:'Fitness heritage, reinterpreted for now.'},
+  {name:'Asics',className:'font-bold tracking-[-.04em]',category:'Sportswear',description:'Technical running with a design-minded outlook.'},
+  {name:'Converse',className:'font-black tracking-[-.05em]',category:'Streetwear',description:'An original canvas for personal expression.'},
+  {name:'Vans',className:'font-black italic tracking-[-.07em]',category:'Streetwear',description:'Off the wall, from skate roots to street style.'},
+  {name:'The North Face',className:'font-bold tracking-[-.04em]',category:'Streetwear',description:'Exploration gear made for the city and beyond.'},
+  {name:'Massimo Dutti',className:'font-serif font-medium tracking-[.03em]',category:'Contemporary',description:'Modern tailoring with a quiet, refined feel.'},
+  {name:'COS',className:'font-medium tracking-[.19em]',category:'Contemporary',description:'Functional design and considered materials.'},
+  {name:'Mango',className:'font-serif font-medium tracking-[.07em]',category:'Contemporary',description:'Mediterranean style for a modern wardrobe.'},
+  {name:'Diesel',className:'font-black tracking-[-.05em]',category:'Streetwear',description:'Bold denim and irreverent everyday pieces.'},
+].sort((a,b)=>a.name.localeCompare(b.name));
